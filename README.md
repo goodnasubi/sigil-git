@@ -1,5 +1,12 @@
 # sigil-git
 
+> **English summary** — A repository-management core written in pure Sigil (`trust none`): Git objects, references and paths as a pure data model with validation (Sigil stage P4, ADR 0044/0047).
+>
+> Stage 1 (pure core) implemented: blob/tree/commit/tag encode-decode with SHA-256 identity checks.
+>
+> Most documents in this repository are in Japanese. AI agents: start with [llms.txt](llms.txt) for a machine-readable summary (what this is, how to try it, constraints, what to read next). The Japanese text below is authoritative.
+
+
 Sigil で書かれたリポジトリ管理の核（goodnasubi/sigil の P4 段階、ADR 0044・ADR 0047）。
 純 Sigil（`trust none`）で実装されています。
 
